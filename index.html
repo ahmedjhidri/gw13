@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gworks Construction - Spécialistes du BTP en Tunisie. Fondations profondes, gros-œuvre, second-œuvre, ouvrages d'art, terrassement et VRD. Qualité, sécurité et respect de l'environnement.">
+    <meta name="keywords" content="Gworks Construction Tunisie, BTP, fondations profondes, gros-œuvre, second-œuvre, ouvrages d'art, terrassement, VRD, construction Tunisie">
+    <meta name="author" content="Gworks Construction">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Gworks Construction - Spécialistes du BTP en Tunisie">
+    <meta property="og:description" content="Spécialistes du BTP et acteur incontournable du secteur. Fondations profondes, gros-œuvre, second-œuvre, ouvrages d'art, terrassement et VRD.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gworks.tn">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Gworks Construction - Spécialistes du BTP en Tunisie</title>
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style">
+    <link rel="preload" href="styles.css" as="style">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Gworks Construction",
+        "url": "https://gworks.tn",
+        "description": "Spécialistes du BTP et acteur incontournable du secteur en Tunisie",
+        "foundingDate": "2013",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "07 Bis, Rue L'Energie Eolienne - 1er Étage, Z.I Charguia I",
+            "addressLocality": "Tunis",
+            "postalCode": "2035",
+            "addressCountry": "Tunisie"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+216-71-805-130",
+            "email": "contact@gworks.tn",
+            "contactType": "customer service"
+        }
+    }
+    </script>
+</head>
+<body class="bg-gray-100 flex flex-col min-h-screen">
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading">
+        <div class="text-center">
+            <div class="animate-spin rounded-full h-16 w-16 border-b-2 border-blue-600 mx-auto mb-4"></div>
+            <h2 class="text-2xl font-bold text-gray-800 mb-2">Gworks Construction</h2>
+            <p class="text-gray-600">Chargement...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white shadow sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-800"><span class="orange-g">G</span>works Construction</div>
+            <div class="header-buttons">
+                <button id="dark-mode-toggle" class="md:hidden" aria-label="Basculer le mode sombre">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="menu-toggle" class="md:hidden" aria-label="Basculer le menu">
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+            </div>
+            <nav class="space-x-6">
+                <a href="index.html" class="text-blue-600 font-medium" aria-current="page">Accueil</a>
+                <a href="about.html" class="text-gray-700 hover:text-blue-600">À Propos</a>
+                <a href="services.html" class="text-gray-700 hover:text-blue-600">Services</a>
+                <a href="projects.html" class="text-gray-700 hover:text-blue-600">Projets</a>
+                <a href="careers.html" class="text-gray-700 hover:text-blue-600">Carrières</a>
+                <a href="contact.html" class="text-gray-700 hover:text-blue-600">Contact</a>
+                <a href="blog.html" class="text-gray-700 hover:text-blue-600">Blog</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero h-screen flex items-center justify-center text-white relative">
+        <div class="slide active" style="background-image: url('photo3.jpg');"></div>
+        <div class="slide" style="background-image: url('we.jpg');"></div>
+        <div class="slide" style="background-image: url('photo2.jpg');"></div>
+        
+        <div class="text-center relative z-10 max-w-4xl mx-auto px-4">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 animate-fade-in">
+                <span class="orange-g">G</span>works Construction
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 animate-fade-in-delay">
+                <strong>We build the future</strong>
+            </p>
+            <p class="text-lg md:text-xl mb-8 animate-fade-in-delay-2 text-blue-100">
+                Devenir le partenaire le plus fiable et économique en respectant l'environnement
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-delay-3">
+                <a href="services.html" class="bg-blue-600 text-white px-8 py-4 rounded-lg hover:bg-blue-700 transition-all duration-300 transform hover:scale-105 text-lg font-semibold">
+                    <i class="fas fa-tools mr-2"></i>Nos Services
+                </a>
+                <a href="projects.html" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg hover:bg-white hover:text-gray-800 transition-all duration-300 transform hover:scale-105 text-lg font-semibold">
+                    <i class="fas fa-eye mr-2"></i>Voir Nos Projets
+                </a>
+            </div>
+        </div>
+        
+        <!-- Slide Navigation -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex space-x-3 z-20">
+            <button class="slide-dot active w-3 h-3 rounded-full bg-white opacity-50 hover:opacity-100 transition-opacity duration-300" onclick="currentSlide(1)"></button>
+            <button class="slide-dot w-3 h-3 rounded-full bg-white opacity-50 hover:opacity-100 transition-opacity duration-300" onclick="currentSlide(2)"></button>
+            <button class="slide-dot w-3 h-3 rounded-full bg-white opacity-50 hover:opacity-100 transition-opacity duration-300" onclick="currentSlide(3)"></button>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Chiffres Clés</h2>
+                <p class="text-gray-600">Notre expertise en chiffres</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center counter-animate">
+                    <div class="text-4xl font-bold text-blue-600 mb-2" data-target="150">0</div>
+                    <p class="text-gray-600">Projets Réalisés</p>
+                </div>
+                <div class="text-center counter-animate">
+                    <div class="text-4xl font-bold text-blue-600 mb-2" data-target="15">0</div>
+                    <p class="text-gray-600">Années d'Expérience</p>
+                </div>
+                <div class="text-center counter-animate">
+                    <div class="text-4xl font-bold text-blue-600 mb-2" data-target="50">0</div>
+                    <p class="text-gray-600">Professionnels Qualifiés</p>
+                </div>
+                <div class="text-center counter-animate">
+                    <div class="text-4xl font-bold text-blue-600 mb-2" data-target="98">0</div>
+                    <p class="text-gray-600">% de Satisfaction Client</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who We Are Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-gray-800 mb-8">Qui Sommes-Nous</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-12"></div>
+                <p class="text-lg text-gray-700 leading-relaxed mb-8">
+                    <strong>Spécialistes du BTP et acteur incontournable du secteur.</strong> Face à des projets toujours plus complets, plus complexes et plus techniques, nous mettons au service de nos clients notre savoir, maîtrise et engagement.
+                </p>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    Notre engagement envers la <strong>qualité, la sécurité et le respect de l'environnement</strong> fait de nous le partenaire de confiance pour tous vos projets de construction.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Nos Services</h2>
+                <p class="text-gray-600">Solutions complètes pour tous vos projets de construction</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-anchor text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Fondations Profondes & Travaux Spéciaux</h3>
+                    <p class="text-gray-600">Solutions techniques avancées pour des fondations solides et durables.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-building text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Gros-Œuvre</h3>
+                    <p class="text-gray-600">Construction de structures solides et durables pour tous types de bâtiments.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-paint-roller text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Second-Œuvre</h3>
+                    <p class="text-gray-600">Finition et aménagement intérieur avec un souci du détail et de la qualité.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-bridge text-2xl text-orange-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Ouvrages d'Art</h3>
+                    <p class="text-gray-600">Conception et réalisation d'infrastructures complexes et spécialisées.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-truck text-2xl text-red-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Terrassement et VRD</h3>
+                    <p class="text-gray-600">Préparation des sols et installation des réseaux divers avec équipements modernes.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shield-alt text-2xl text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Engagement QHSSE</h3>
+                    <p class="text-gray-600">Qualité, Hygiène, Santé, Sécurité et Environnement au cœur de nos préoccupations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strengths Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Nos Atouts</h2>
+                <p class="text-gray-600">Ce qui nous distingue dans le secteur</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-graduation-cap text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Compétences et Professionnalisme</h3>
+                    <p class="text-gray-600">Équipe qualifiée et expérimentée</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Formation Continue</h3>
+                    <p class="text-gray-600">Veille technologique constante</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-cogs text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Matériel Performant</h3>
+                    <p class="text-gray-600">Atelier de réparation interne</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-award text-2xl text-orange-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Haute Qualité</h3>
+                    <p class="text-gray-600">Réalisation et prestations d'excellence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="text-center py-16">
+        <div class="bg-gradient-to-r from-blue-600 to-blue-800 text-white p-8 rounded-lg max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-6">Prêt à Construire Votre Avenir ?</h2>
+            <p class="text-xl mb-8">
+                Discutons de votre projet et découvrez comment notre expertise peut le concrétiser avec qualité et professionnalisme.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-white text-blue-600 px-8 py-4 rounded-lg hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 font-semibold text-lg">
+                    <i class="fas fa-phone mr-2"></i>Demander un Devis
+                </a>
+                <a href="projects.html" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg hover:bg-white hover:text-blue-600 transition-all duration-300 transform hover:scale-105 font-semibold text-lg">
+                    <i class="fas fa-eye mr-2"></i>Voir Nos Réalisations
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="bg-gray-50 py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Restez Connecté</h2>
+                <p class="text-gray-600 mb-8 text-lg">Abonnez-vous à notre newsletter pour les actualités, conseils et innovations du secteur.</p>
+                <form id="newsletter-form" class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+                    <input type="email" id="newsletter-email" placeholder="Votre adresse email" 
+                           class="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300"
+                           required>
+                    <button type="submit" 
+                            class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-all duration-300 transform hover:scale-105 font-semibold">
+                        <i class="fas fa-paper-plane mr-2"></i>S'abonner
+                    </button>
+                </form>
+                <div id="newsletter-success" class="hidden mt-4 p-3 bg-green-100 border border-green-400 text-green-700 rounded-lg">
+                    <i class="fas fa-check-circle mr-2"></i>Merci pour votre inscription !
+                </div>
+                <p class="text-sm text-gray-500 mt-4">Nous respectons votre vie privée. Désabonnement à tout moment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="text-lg font-semibold mb-4"><span class="orange-g">G</span>works Construction</h4>
+                    <p>We build the future</p>
+                    <p class="text-sm text-gray-400 mt-2">
+                        07 Bis, Rue L'Energie Eolienne - 1er Étage<br>
+                        Z.I Charguia I - 2035 Tunis - Tunisie
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Liens Rapides</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="hover:text-blue-400">À Propos</a></li>
+                        <li><a href="services.html" class="hover:text-blue-400">Services</a></li>
+                        <li><a href="projects.html" class="hover:text-blue-400">Projets</a></li>
+                        <li><a href="careers.html" class="hover:text-blue-400">Carrières</a></li>
+                        <li><a href="contact.html" class="hover:text-blue-400">Contact</a></li>
+                        <li><a href="blog.html" class="hover:text-blue-400">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-blue-400 mr-2"></i>
+                            <span>(+216) 71 805 130</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-fax text-blue-400 mr-2"></i>
+                            <span>(+216) 71 771 871</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-blue-400 mr-2"></i>
+                            <span>contact@gworks.tn</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-globe text-blue-400 mr-2"></i>
+                            <span>www.gworks.tn</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-8 pt-8 border-t border-gray-700">
+                <p>© 2025 Gworks Construction. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Retour en haut">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Floating Contact Button -->
+    <div id="floating-contact" class="fixed bottom-20 left-4 z-50">
+        <button class="bg-green-600 text-white p-4 rounded-full shadow-lg hover:bg-green-700 transition-all duration-300 transform hover:scale-110" 
+                aria-label="Contact Rapide" onclick="toggleContactMenu()">
+            <i class="fas fa-phone text-xl"></i>
+        </button>
+        <div id="contact-menu" class="hidden absolute bottom-16 left-0 bg-white rounded-lg shadow-xl p-4 min-w-64">
+            <h3 class="font-semibold text-gray-800 mb-3">Contact Rapide</h3>
+            <div class="space-y-2 text-sm">
+                <div class="flex items-center">
+                    <i class="fas fa-phone text-green-600 mr-2"></i>
+                    <a href="tel:+21671805130" class="text-gray-700 hover:text-green-600">(+216) 71 805 130</a>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-envelope text-green-600 mr-2"></i>
+                    <a href="mailto:contact@gworks.tn" class="text-gray-700 hover:text-green-600">contact@gworks.tn</a>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-map-marker-alt text-green-600 mr-2"></i>
+                    <span class="text-gray-700">Tunis, Tunisie</span>
+                </div>
+            </div>
+            <div class="mt-3 pt-3 border-t border-gray-200">
+                <a href="contact.html" class="block text-center bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 transition-colors duration-300 text-sm">
+                    Demander un Devis
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        // Loading Screen
+        window.addEventListener('load', () => {
+            const loadingScreen = document.getElementById('loading-screen');
+            setTimeout(() => {
+                loadingScreen.classList.add('hidden');
+                setTimeout(() => {
+                    loadingScreen.style.display = 'none';
+                }, 500);
+            }, 1000);
+        });
+
+        // Dark Mode Toggle
+        const darkModeToggle = document.getElementById('dark-mode-toggle');
+        const toggleDarkMode = () => {
+            console.log("Dark mode toggle triggered");
+            document.body.classList.toggle('dark-mode');
+            const isDarkMode = document.body.classList.contains('dark-mode');
+            darkModeToggle.innerHTML = isDarkMode ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+            localStorage.setItem('darkMode', isDarkMode);
+        };
+        darkModeToggle.addEventListener('click', toggleDarkMode);
+        darkModeToggle.addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            toggleDarkMode();
+        });
+
+        // Restore Dark Mode Preference
+        if (localStorage.getItem('darkMode') === 'true') {
+            document.body.classList.add('dark-mode');
+            darkModeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+        }
+
+        // Hamburger Menu Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const nav = document.querySelector('nav');
+        const toggleMenu = () => {
+            console.log("Hamburger menu toggle triggered");
+            nav.classList.toggle('active');
+        };
+        menuToggle.addEventListener('click', toggleMenu);
+        menuToggle.addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            toggleMenu();
+        });
+
+        // Close Menu When a Navigation Link is Clicked
+        const navLinks = document.querySelectorAll('nav a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                console.log("Navigation link clicked, closing menu");
+                nav.classList.remove('active');
+            });
+            link.addEventListener('touchstart', (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                console.log("Navigation link tapped, closing menu");
+                nav.classList.remove('active');
+                window.location.href = link.href;
+            });
+        });
+
+        // Sticky Header on Scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            header.classList.toggle('scrolled', window.scrollY > 0);
+        });
+
+        // Back to Top Button
+        const backToTop = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            backToTop.classList.toggle('visible', window.scrollY > 300);
+        });
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        backToTop.addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Floating Contact Button
+        function toggleContactMenu() {
+            const contactMenu = document.getElementById('contact-menu');
+            contactMenu.classList.toggle('hidden');
+        }
+
+        // Newsletter Subscription
+        const newsletterForm = document.getElementById('newsletter-form');
+        if (newsletterForm) {
+            newsletterForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                const email = document.getElementById('newsletter-email').value.trim();
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                
+                if (!emailRegex.test(email)) {
+                    alert('Veuillez entrer une adresse email valide');
+                    return;
+                }
+                
+                // Show success message
+                document.getElementById('newsletter-success').classList.remove('hidden');
+                newsletterForm.reset();
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    document.getElementById('newsletter-success').classList.add('hidden');
+                }, 5000);
+                
+                // Here you would typically send the email to your backend
+                console.log('Newsletter subscription:', email);
+            });
+        }
+
+        // Slideshow
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.slide-dot');
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+            });
+            dots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === index);
+            });
+        }
+
+        function nextSlide() {
+            currentSlideIndex = (currentSlideIndex + 1) % slides.length;
+            showSlide(currentSlideIndex);
+        }
+
+        function currentSlide(index) {
+            currentSlideIndex = index - 1;
+            showSlide(currentSlideIndex);
+        }
+
+        // Auto-advance slides every 5 seconds
+        setInterval(nextSlide, 5000);
+
+        // Animated Counters
+        const counters = document.querySelectorAll('.counter-animate');
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counter = entry.target.querySelector('[data-target]');
+                    const target = parseInt(counter.getAttribute('data-target'));
+                    const duration = 2000; // 2 seconds
+                    const increment = target / (duration / 16); // 60fps
+                    let current = 0;
+
+                    const updateCounter = () => {
+                        current += increment;
+                        if (current < target) {
+                            counter.textContent = Math.floor(current);
+                            requestAnimationFrame(updateCounter);
+                        } else {
+                            counter.textContent = target;
+                        }
+                    };
+
+                    updateCounter();
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        counters.forEach(counter => counterObserver.observe(counter));
+
+        // Intersection Observer for Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all elements with fade-in class
+        document.addEventListener('DOMContentLoaded', () => {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(el => observer.observe(el));
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Button loading animations
+        document.querySelectorAll('button, a').forEach(button => {
+            button.addEventListener('click', function() {
+                if (this.classList.contains('loading')) return;
+                
+                this.classList.add('loading');
+                this.style.pointerEvents = 'none';
+                
+                setTimeout(() => {
+                    this.classList.remove('loading');
+                    this.style.pointerEvents = 'auto';
+                }, 1000);
+            });
+        });
+
+        // Parallax effect for hero section
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            if (hero) {
+                hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+
+        // Typing effect for hero title
+        function typeWriter(element, text, speed = 100) {
+            let i = 0;
+            element.innerHTML = '';
+            
+            function type() {
+                if (i < text.length) {
+                    element.innerHTML += text.charAt(i);
+                    i++;
+                    setTimeout(type, speed);
+                }
+            }
+            
+            type();
+        }
+
+        // Initialize typing effect when page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            const heroTitle = document.querySelector('.hero h1');
+            if (heroTitle) {
+                const originalText = heroTitle.textContent;
+                setTimeout(() => {
+                    typeWriter(heroTitle, originalText, 100);
+                }, 1000);
+            }
+        });
+    </script>
+</body>
+</html>
